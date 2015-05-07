@@ -4,5 +4,7 @@ The OMA LwM2M Kit aims to provide components to help users to learn about this t
 
 The kit is provided in two different sizes. First one is the "OMA LwM2M Starter Kit", the most cheap and simplest, and the second one, the "OMA LwM2M Advanced LabKit" provides more components and encapsulations.
 
+Start fast with the [Getting Started guide](https://github.com/HOP-Ubiquitous/GettingStarted_Develop/wiki/3.-Homard-(LwM2M-Server))
+
 ![](http://cdn.shopify.com/s/files/1/0787/4195/products/architecture_tag_09de6929-333d-4999-b2d6-8449ba0d3737_large.png?v=1425852926)
 
