@@ -10,4 +10,6 @@ Start fast with the [Getting Started guide](https://github.com/HOP-Ubiquitous/Ge
 
 Do you need some device? Visit our [shop](http://shop.hopu.eu/).
 
+If you have some question do not hesitate to send us an email to support@hopu.eu
+
 ![](http://cdn.shopify.com/s/files/1/0787/4195/products/architecture_tag_09de6929-333d-4999-b2d6-8449ba0d3737_large.png?v=1425852926)
