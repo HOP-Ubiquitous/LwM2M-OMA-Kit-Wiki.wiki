@@ -1,5 +1,3 @@
-# OMA LwM2M HOP Kits Wiki
-
 Discover all the potential of OMA LwM2M and Bluetooth Smart with the Starter Kit developed by HOP Ubiquitous in collaboration with the Open Mobile Alliance.
 
 The OMA LwM2M Kit aims to provide components to help users to learn about this technology and also to develop a IoT platform based on one of the newest and more powerfully IoT protocols, Lightweight M2M.
